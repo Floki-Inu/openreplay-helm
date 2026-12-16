@@ -3,7 +3,7 @@ entries:
   openreplay:
   - apiVersion: v2
     appVersion: v1.28.0
-    created: "2026-12-15T03:08:03.315492945Z"
+    created: "2026-12-16T03:06:07.7549884Z"
     dependencies:
     - condition: ingress-nginx.enabled
       name: ingress-nginx
@@ -14,10 +14,10 @@ entries:
       repository: file://charts/connector
       version: 0.1.1
     description: A Helm chart for Kubernetes
-    digest: 54e38ed5b4d200217bae1411aeebd7331cf32d9f74cf3c285a0d259aff14594f
+    digest: 877facf9375039a8c34388faece1beff02785e33165d78962bb8c3ffea72eac8
     name: openreplay
     type: application
     urls:
-    - https://floki-inu.github.io/openreplay-helm/openreplay-0.1.608.tgz
-    version: 0.1.608
-generated: "2026-12-15T03:08:03.301677791Z"
+    - https://floki-inu.github.io/openreplay-helm/openreplay-0.1.609.tgz
+    version: 0.1.609
+generated: "2026-12-16T03:06:07.744439615Z"
